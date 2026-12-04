@@ -1,4 +1,5 @@
 import  './form.scss';
+import {Button} from "@/shared/ui/button";
 const Form = (props) => {
 
     const { onSubmit,  children } = props;
@@ -11,6 +12,10 @@ const Form = (props) => {
             <div className="form__bottom">
 
             </div>
+
+            <Button>
+                жми
+            </Button>
         </form>
     )
 }
