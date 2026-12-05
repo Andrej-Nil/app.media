@@ -4,6 +4,11 @@
   gap: 7px;
 }
 
+.field__label{
+  font-size: 1.6rem;
+}
+
+
 .field__input{
   outline: none;
   border: none;
@@ -23,4 +28,9 @@
 
 .field__input:focus::placeholder {
   opacity: 0;
+}
+
+.field__error{
+  font-size: 1.2rem;
+  color: var(--danger-color);
 }

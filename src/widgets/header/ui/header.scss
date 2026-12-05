@@ -1,0 +1,13 @@
+.header{
+}
+
+
+.header__inner{
+  display: flex;
+  align-items: center;
+  border-radius:  0 0 5px 5px;
+  height: 60px;
+  border-top: none;
+  background: var(--surface-color);
+}
+

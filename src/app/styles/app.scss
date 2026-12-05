@@ -4,21 +4,26 @@ $main-font-size: 1.6rem;
 
 $white-color: #ffffff;
 $black-color: #000000;
+$grey-color: #777777;
 
 
-$bg-color: #0D1321;
+$bg-color: #07080A;
+//$bg-color: #0D1321;
 
 $surface-color: rgba(255, 255, 255, 0.03);
 
+$light-surface-color: rgba(255, 255, 255, 0.06);
 
-$primary-color: #1D2D44;
-$secondary-color: #3E5C76;
-$accent-color: #1a73c0;
-$light-accent-color: #1f82d8;
-$danger-color: #a51e1c;
+$dark-surface-color: rgba(0, 0, 0, 0.6);
+
+$primary-color: #212930;
+$secondary-color: #3B4956;
+$accent-color: #1c5284;
+$light-accent-color: #3074b1;
+$danger-color: #dd5756;
 $success-color: #285720;
 
-$text-primary: #d2d6da;
+$text-primary: #ebebeb;
 $text-muted: #888888;
 
 
@@ -38,13 +43,14 @@ $text-muted: #888888;
   --main-font: #{$main-font};
   --title-font: #{$title-font};
   --main-font-size: #{$main-font-size};
-
-
   --white-color: #{$white-color};
   --black-color: #{$black-color};
+  --grey-color: #{$grey-color};
 
   --bg-color: #{$bg-color};
   --surface-color: #{$surface-color};
+  --light-surface-color: #{$light-surface-color};
+  --dark-surface-color: #{$dark-surface-color};
   --primary-color: #{$primary-color};
   --secondary-color: #{$secondary-color};
   --accent-color: #{$accent-color};

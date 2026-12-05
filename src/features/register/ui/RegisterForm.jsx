@@ -1,24 +1,45 @@
 import {Form} from "@/shared/ui/form";
 import {Field} from "@/shared/ui/field";
 import {useEffect, useRef, useState} from "react";
+import {useRegister} from "../model/useRegister";
 
 const RegisterForm = () => {
-
+    const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
-    const emailRef = useRef(null);
+    const nameRef = useRef(null);
+
+    const registerMutation = useRegister()
 
     useEffect(() => {
-        emailRef.current?.focus();
+        nameRef.current?.focus();
     }, [])
 
     const handleSubmit = (e) => {
         e.preventDefault();
+
+        registerMutation.mutate(
+            {name, email, password},
+
+        )
     }
     return (
-        <Form onSubmit={handleSubmit}>
+        <Form
+            noValidate
+            onSubmit={handleSubmit}
+        >
+
             <Field
-                ref={emailRef}
+                ref={nameRef}
+                placeholder="Введите имя"
+                label="Имя"
+                name="name"
+                type="text"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+            />
+
+            <Field
                 placeholder="Введите почту"
                 label="Почта"
                 name="email"

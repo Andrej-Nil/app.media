@@ -1,10 +1,13 @@
-
-import './styles/app.scss'
+import QueryProvider from "@/app/providers/QueryProvider";
 import {RouterProvider} from "react-router";
 import {router} from "./routes";
+import './styles/app.scss'
 function App() {
     return (
-        <RouterProvider router={router} />
+        <QueryProvider>
+            <RouterProvider router={router} />
+        </QueryProvider>
+
     )
 }
 

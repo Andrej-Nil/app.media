@@ -1,5 +1,5 @@
 import axios from 'axios';
-// import {queryClient} from "./queryClient";
+import {queryClient} from "./queryClient";
 
 const api = axios.create({
     baseURL: 'http://api.media.local',
@@ -8,21 +8,22 @@ const api = axios.create({
     withCredentials: true,
     withXSRFToken: true,
     headers: {
-        'X-Requested-With': 'XMLHttpRequest',
+        // 'X-Requested-With': 'XMLHttpRequest',
         'Accept': 'application/json',
+        'Content-Type': 'application/json',
     }
 });
 
-//
-// api.interceptors.response.use(
-//     response => response,
-//     error => {
-//         if (error.response?.status === 401) {
-//             queryClient.setQueryData(['user'], null);
-//         }
-//
-//         return Promise.reject(error);
-//     }
-// );
+
+api.interceptors.response.use(
+    response => response,
+    error => {
+        if (error.response?.status === 401) {
+            queryClient.setQueryData(['user'], null);
+        }
+
+        return Promise.reject(error);
+    }
+);
 
 export default api;

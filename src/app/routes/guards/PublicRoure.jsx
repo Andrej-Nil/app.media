@@ -1,8 +1,10 @@
 import {Navigate, Outlet} from "react-router";
+import {useUser} from "@/entities/user/model/useUser";
 
 const PublicRoure = () => {
-    if(false) {
-        return <Navigate to="/" replace />
+    const {data: user} = useUser();
+    if(user) {
+        return <Navigate to="/home" replace />
     }
 
     return <Outlet />

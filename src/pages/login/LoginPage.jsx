@@ -1,13 +1,13 @@
 import {Link} from "react-router";
+import LoginForm from "@/features/login/ui/LoginForm";
 
 const LoginPage = () => {
     return (
-        <div className="content in-center">
-            <div className="block">
-                <Link to="/registration">
-                    registration
-                </Link>
-            </div>
+        <div className="content in-center container small">
+            <LoginForm />
+            <Link to="/registration">
+                registration
+            </Link>
         </div>
     )
 }
