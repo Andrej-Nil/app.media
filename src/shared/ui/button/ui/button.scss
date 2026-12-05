@@ -1,0 +1,22 @@
+.btn{
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 20px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.btn--primary{
+  background: var(--accent-color);
+  color: var(--white-color);
+  &:hover{
+    background: var(--light-accent-color);
+  }
+  &[disabled]{
+    &:hover{
+      background: var(--primary-color);
+    }
+  }
+}

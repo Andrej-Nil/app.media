@@ -14,7 +14,7 @@ const Form = (props) => {
             </div>
 
             <Button>
-                жми
+                Регистрация
             </Button>
         </form>
     )

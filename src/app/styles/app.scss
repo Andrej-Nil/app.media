@@ -5,6 +5,7 @@ $main-font-size: 1.6rem;
 $white-color: #ffffff;
 $black-color: #000000;
 
+
 $bg-color: #0D1321;
 
 $surface-color: rgba(255, 255, 255, 0.03);
@@ -13,10 +14,12 @@ $surface-color: rgba(255, 255, 255, 0.03);
 $primary-color: #1D2D44;
 $secondary-color: #3E5C76;
 $accent-color: #1a73c0;
+$light-accent-color: #1f82d8;
 $danger-color: #a51e1c;
 $success-color: #285720;
 
-$text-color: #d2d6da;
+$text-primary: #d2d6da;
+$text-muted: #888888;
 
 
 
@@ -45,10 +48,12 @@ $text-color: #d2d6da;
   --primary-color: #{$primary-color};
   --secondary-color: #{$secondary-color};
   --accent-color: #{$accent-color};
+  --light-accent-color: #{$light-accent-color};
   --danger-color: #{$danger-color};
   --success-color: #{$success-color};
 
-  --text-color: #{$text-color};
+  --text-primary: #{$text-primary};
+  --text-muted: #{$text-muted};
 
 
   //--light-primary-color: #{$light-primary-color};
@@ -79,7 +84,7 @@ html{
 body{
   font-family: var(--main-font);
   font-size: var(--main-font-size);
-  color: var(--text-color);
+  color: var(--text-primary);
   background: var(--bg-color);
 }
 
@@ -158,7 +163,7 @@ video {
   margin: 0 auto;
   padding: 0 15px;
   &.small{
-    max-width: 320px;
+    max-width: 420px;
   }
   &.middle{
     max-width: 1070px;
@@ -168,7 +173,7 @@ video {
 
 .block{
   background: var(--surface-color);
-  padding: 30px;
+  padding: 30px 40px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
   border-radius: 10px;
 }

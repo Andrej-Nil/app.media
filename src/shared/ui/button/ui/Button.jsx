@@ -4,7 +4,7 @@ const Button = (props) => {
         children
     } = props;
     return (
-        <button>{children}</button>
+        <button className="btn btn--primary">{children}</button>
     )
 }
 
