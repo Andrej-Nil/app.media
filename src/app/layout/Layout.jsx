@@ -5,9 +5,12 @@ const Layout = () => {
     return(
         <div className="app">
             <Header />
-            <div className="content">
-                <Outlet />
+            <div className="container">
+                <div className="content">
+                    <Outlet />
+                </div>
             </div>
+
         </div>
 
     )

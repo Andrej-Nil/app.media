@@ -23,7 +23,7 @@ const Form = (props) => {
 
             {isLoading && <FormLoader text={loaderText} />}
 
-            {title && <h2 className="h2">{title}</h2>}
+            {title && <p className="form__title">{title}</p>}
 
             {text && <p className="form__message">{text}</p>}
 

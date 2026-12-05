@@ -3,7 +3,7 @@ import {useUser} from "@/entities/user";
 import {Loader} from "@/shared/ui/loader";
 
 const Wrapper = () => {
-    const { isPending} = useUser();
+    const {data, isPending} = useUser();
     return isPending ? <Loader /> : <Outlet />;
 }
 

@@ -1,5 +1,5 @@
 import {Navigate, Outlet} from "react-router";
-import {useUser} from "@/entities/user/model/useUser";
+import {useUser} from "@/entities/user";
 
 const PrivateRoute = () => {
 
