@@ -1,0 +1,24 @@
+.panel-sidebar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  max-width: 240px;
+  width: 100%;
+  background: var(--dark-surface-color);
+}
+
+.sidebar__top{
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  height: 60px;
+}
+
+.panel-sidebar__title{
+  font-size: 1.8rem;
+}
+
+.panel-sidebar__body{
+  padding: 20px;
+}

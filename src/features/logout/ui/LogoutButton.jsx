@@ -12,7 +12,7 @@ const LogoutButton = () => {
         logoutMutation.mutate();
     }
     return (
-        <Button type="button" onClick={handleClick} className="btn--icon logout-button">
+        <Button title="Выйти из аккаунта" type="button" onClick={handleClick} className="btn--icon logout-button">
             <UseAnimations animation={logOut} size={20} />
         </Button>
     )

@@ -1,11 +1,14 @@
-import {createBrowserRouter, Navigate} from "react-router";
-import Layout from "@/app/layout/Layout";
+import {createBrowserRouter} from "react-router";
 import PrivateRoute from "@/app/routes/guards/PrivateRoute";
 import PublicRoute from "@/app/routes/guards/PublicRoute";
+
+import {Layout, PanelLayout} from "@/app/layouts";
+
 import {LoginPage} from "@/pages/login";
 import {RegistrationPage} from "@/pages/registration";
-import Wrapper from "@/app/layout/Wrapper";
+import Wrapper from "@/app/layouts/layout/Wrapper";
 import GalleryPage from "@/pages/gallery/GalleryPage";
+import {Dashboard} from "@/pages/admin/dashboard";
 
 export const router = createBrowserRouter([
 
@@ -21,6 +24,14 @@ export const router = createBrowserRouter([
                         children: [
                             { index: true, element: <h1>Home</h1> },
                             { path: 'gallery', element: <GalleryPage /> },
+                        ]
+                    },
+                    {
+                        path: 'panel',
+                        element: <PanelLayout />,
+                        children: [
+                            { index: true, element: <Dashboard /> },
+                            { path: 'gallery', element: <h1>Admin Gallery</h1> },
                         ]
                     }
                 ]

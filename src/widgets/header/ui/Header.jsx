@@ -8,6 +8,7 @@ const Header = () => {
                 <div className="header__content">
                     <div className="header-nav">
                         <Link to="/gallery">Галерея</Link>
+                        <Link to="/panel" target="_blank">Панель</Link>
                     </div>
                     <div className="header__controls">
                         <LogoutButton />

@@ -23,7 +23,10 @@ $light-accent-color: #3074b1;
 $danger-color: #dd5756;
 $success-color: #285720;
 
-$text-primary: #ebebeb;
+$text-primary: #cccccc;
+$text-secondary: #ededed;
+$text-accent: #357dbf;
+$text-light-accent: #49a0f4;
 $text-muted: #888888;
 
 
@@ -59,6 +62,9 @@ $text-muted: #888888;
   --success-color: #{$success-color};
 
   --text-primary: #{$text-primary};
+  --text-secondary: #{$text-secondary};
+  --text-accent: #{$text-accent};
+  --text-light-accent: #{$text-light-accent};
   --text-muted: #{$text-muted};
 
 
