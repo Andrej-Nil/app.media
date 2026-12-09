@@ -1,10 +1,12 @@
 import './button.scss';
 const Button = (props) => {
     const {
-        children
+        children,
+        className,
+        ...propsButton
     } = props;
     return (
-        <button>{children}</button>
+        <button className={`btn ${className ?? ''}`} {...propsButton}>{children}</button>
     )
 }
 

@@ -1,0 +1,22 @@
+.header{
+}
+
+
+.header__inner{
+
+}
+
+.header__content{
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  border-radius:  0 0 5px 5px;
+  height: 60px;
+  border-top: none;
+  background: var(--surface-color);
+}
+
+.header__controls{
+  margin-left: auto;
+}
+

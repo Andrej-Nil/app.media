@@ -1,0 +1,31 @@
+.panel-header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  padding: 0 20px;
+  height: 60px;
+  background: var(--surface-color);
+}
+
+.panel-header-nav__title{
+  margin-bottom: 4px;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+.panel-header-nav__list{
+  display: flex;
+  gap: 10px;
+
+}
+
+.panel-header-nav__link{
+  font-size: 1.4rem;
+  color: var(--text-accent);
+  transition: color 0.2s ease-in-out;
+  &:hover{
+    color: var(--text-light-accent);
+  }
+}

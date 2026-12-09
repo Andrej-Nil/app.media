@@ -1,29 +1,57 @@
 import {createBrowserRouter} from "react-router";
-import Layout from "@/app/layout/Layout";
 import PrivateRoute from "@/app/routes/guards/PrivateRoute";
-import PublicRoure from "@/app/routes/guards/PublicRoure";
+import PublicRoute from "@/app/routes/guards/PublicRoute";
+import {Layout, PanelLayout, PanelCategoryLayout} from "@/app/layouts";
 import {LoginPage} from "@/pages/login";
 import {RegistrationPage} from "@/pages/registration";
+import Wrapper from "@/app/layouts/layout/Wrapper";
+import GalleryPage from "@/pages/gallery/GalleryPage";
+import {Dashboard} from "@/pages/panel/dashboard";
 
 export const router = createBrowserRouter([
+
     {
         path: '/',
-        element: <Layout />,
+        element: <Wrapper />,
         children: [
             {
                 element: <PrivateRoute />,
                 children: [
-                    {index: true, element: <h1>Private</h1>}
-                ]
-            }
+                    {
+                        element: <Layout />,
+                        children: [
+                            { index: true, element: <h1>Home</h1> },
+                            { path: 'gallery', element: <GalleryPage /> },
+                        ]
+                    },
+                    {
+                        path: 'panel',
+                        element: <PanelLayout />,
+                        children: [
+                            { index: true, element: <Dashboard /> },
+                            {
+                                path: 'categories',
+                                element: <PanelCategoryLayout />,
+                                children: [
+                                    { index: true, element: <h1>categories</h1> },
+                                    { path: 'create', element: <h1>create</h1> },
+                                    { path: 'sort', element: <h1>sort</h1> },
+                                ]
 
-        ]
-    },
-    {
-        element: <PublicRoure />,
-        children: [
-            { path: '/sign-up', element: <LoginPage /> },
-            { path: '/registration', element: <RegistrationPage /> }
+                            },
+                            { path: 'tags', element: <h1>tags</h1> },
+                            { path: 'images', element: <h1>images</h1> },
+                        ]
+                    }
+                ]
+            },
+            {
+                element: <PublicRoute />,
+                children: [
+                    { path: 'sign-in', element: <LoginPage /> },
+                    { path: 'registration', element: <RegistrationPage /> }
+                ]
+            },
         ]
 
     }
