@@ -1,4 +1,5 @@
 import './panel-sidebar.scss';
+import {PanelNav} from "@/shared/ui/panel";
 
 const PanelSidebar = () => {
     return (
@@ -7,7 +8,7 @@ const PanelSidebar = () => {
                 <p className="panel-sidebar__title">Панель управления</p>
             </div>
             <div className="panel-sidebar__body">
-
+                 <PanelNav />
             </div>
 
         </div>

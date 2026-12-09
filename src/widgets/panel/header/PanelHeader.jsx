@@ -8,8 +8,8 @@ const PanelHeader = () => {
             <nav className="panel-header-nav">
                 <p className="panel-header-nav__title">Навигация по сайту</p>
                 <div className="panel-header-nav__list">
-                    <Link to="/" target="_blank" className="panel-header-nav__link">Главная</Link>
-                    <Link to="/gallery" target="_blank" className="panel-header-nav__link">Галерея</Link>
+                    <Link to="/" className="panel-header-nav__link">Главная</Link>
+                    <Link to="/gallery" className="panel-header-nav__link">Галерея</Link>
                 </div>
             </nav>
 

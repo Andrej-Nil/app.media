@@ -6,7 +6,7 @@ const PanelContent = ({children}) => {
         <div className="panel-content">
             <PanelHeader/>
 
-            <div className="panel-main">
+            <div className="panel-body">
                 {children}
             </div>
 

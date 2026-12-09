@@ -1,0 +1,9 @@
+.panel-page-nav{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+  width: 270px;
+  padding: 20px;
+  background: var(--primary-color);
+}

@@ -1,14 +1,12 @@
 import {createBrowserRouter} from "react-router";
 import PrivateRoute from "@/app/routes/guards/PrivateRoute";
 import PublicRoute from "@/app/routes/guards/PublicRoute";
-
-import {Layout, PanelLayout} from "@/app/layouts";
-
+import {Layout, PanelLayout, PanelCategoryLayout} from "@/app/layouts";
 import {LoginPage} from "@/pages/login";
 import {RegistrationPage} from "@/pages/registration";
 import Wrapper from "@/app/layouts/layout/Wrapper";
 import GalleryPage from "@/pages/gallery/GalleryPage";
-import {Dashboard} from "@/pages/admin/dashboard";
+import {Dashboard} from "@/pages/panel/dashboard";
 
 export const router = createBrowserRouter([
 
@@ -31,7 +29,18 @@ export const router = createBrowserRouter([
                         element: <PanelLayout />,
                         children: [
                             { index: true, element: <Dashboard /> },
-                            { path: 'gallery', element: <h1>Admin Gallery</h1> },
+                            {
+                                path: 'categories',
+                                element: <PanelCategoryLayout />,
+                                children: [
+                                    { index: true, element: <h1>categories</h1> },
+                                    { path: 'create', element: <h1>create</h1> },
+                                    { path: 'sort', element: <h1>sort</h1> },
+                                ]
+
+                            },
+                            { path: 'tags', element: <h1>tags</h1> },
+                            { path: 'images', element: <h1>images</h1> },
                         ]
                     }
                 ]
@@ -48,25 +57,3 @@ export const router = createBrowserRouter([
     }
 
 ]);
-
-// {
-//     path: '/',
-//     element: <Layout />,
-//     children: [
-//         {
-//             element: <PrivateRoute />,
-//             children: [
-//                 {index: true, element: <h1>Private</h1>}
-//             ]
-//         }
-//
-//     ]
-// },
-// {
-//     element: <PublicRoute />,
-//     children: [
-//         { path: '/sign-up', element: <LoginPage /> },
-//         { path: '/registration', element: <RegistrationPage /> }
-//     ]
-//
-// }
