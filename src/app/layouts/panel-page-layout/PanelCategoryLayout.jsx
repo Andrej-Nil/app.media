@@ -1,11 +1,15 @@
 import {Outlet} from "react-router";
 import PanelPageLayout from "./PanelPageLayout";
-import { PanelCategoryNav } from "@/pages/panel/category";
+import {PanelPageNav, PanelPageNavItem} from "@/shared/ui/panel";
 
 const PanelCategoryLayout = () => {
     return (
         <PanelPageLayout>
-            <PanelCategoryNav />
+            <PanelPageNav>
+                <PanelPageNavItem to="/panel/categories" text="Список категорий"/>
+                <PanelPageNavItem to="/panel/categories/create" text="Добавить категорию"/>
+                <PanelPageNavItem to="/panel/categories/sort" text="Сортировка"/>
+            </PanelPageNav>
             <Outlet />
         </PanelPageLayout>
     )

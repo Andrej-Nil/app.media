@@ -7,6 +7,7 @@ import {RegistrationPage} from "@/pages/registration";
 import Wrapper from "@/app/layouts/layout/Wrapper";
 import GalleryPage from "@/pages/gallery/GalleryPage";
 import {Dashboard} from "@/pages/panel/dashboard";
+import {CategoryIndexPage} from "@/pages/panel/category";
 
 export const router = createBrowserRouter([
 
@@ -33,7 +34,7 @@ export const router = createBrowserRouter([
                                 path: 'categories',
                                 element: <PanelCategoryLayout />,
                                 children: [
-                                    { index: true, element: <h1>categories</h1> },
+                                    { index: true, element: <CategoryIndexPage /> },
                                     { path: 'create', element: <h1>create</h1> },
                                     { path: 'sort', element: <h1>sort</h1> },
                                 ]
