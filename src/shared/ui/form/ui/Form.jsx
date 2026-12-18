@@ -1,7 +1,8 @@
 import {Button} from "@/shared/ui/button";
 import {Link} from "react-router";
-import  './form.scss';
+
 import FormLoader from "@/shared/ui/form/ui/FormLoader";
+import  './form.scss';
 const Form = (props) => {
 
     const {

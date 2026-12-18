@@ -2,7 +2,7 @@ import {Outlet} from "react-router";
 import PanelPageLayout from "./PanelPageLayout";
 import {PanelPageNav, PanelPageNavItem} from "@/shared/ui/panel";
 
-const PanelCategoryLayout = () => {
+const PanelCategoriesLayout = () => {
     return (
         <PanelPageLayout>
             <PanelPageNav>
@@ -15,4 +15,4 @@ const PanelCategoryLayout = () => {
     )
 }
 
-export default PanelCategoryLayout;
+export default PanelCategoriesLayout;

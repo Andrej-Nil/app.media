@@ -1,0 +1,53 @@
+.image-field{
+
+}
+
+.image-field__dropzone{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  border-radius: 5px;
+  border: 2px solid var(--primary-color);
+  cursor: pointer;
+
+  &:hover .image-field__placeholder{
+   margin-bottom:20px;
+    opacity: 1
+  }
+}
+
+.image-field__placeholder{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: 0.2s;
+  opacity: 0.7;
+}
+
+
+.image-field__icon{
+  font-size: 6rem;
+  padding: 10px;
+  background: var(--primary-color);
+  color: var(--text-accent);
+  border-radius: 5px;
+}
+
+
+.image-field__message{
+  text-align: center;
+  color: var(--text-accent);
+}
+
+.image-field__input{
+  display: none;
+}
+
+.image-field__hint{
+  margin-top: 5px;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
