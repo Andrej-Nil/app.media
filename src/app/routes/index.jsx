@@ -1,12 +1,19 @@
 import {createBrowserRouter} from "react-router";
 import PrivateRoute from "@/app/routes/guards/PrivateRoute";
 import PublicRoute from "@/app/routes/guards/PublicRoute";
-import {Layout, PanelLayout, PanelCategoryLayout} from "@/app/layouts";
+import {
+    Layout,
+    PanelLayout,
+    PanelCategoriesLayout,
+    PanelImagesLayout
+} from "@/app/layouts";
 import {LoginPage} from "@/pages/login";
 import {RegistrationPage} from "@/pages/registration";
 import Wrapper from "@/app/layouts/layout/Wrapper";
 import GalleryPage from "@/pages/gallery/GalleryPage";
 import {Dashboard} from "@/pages/panel/dashboard";
+import {CategoriesIndexPage} from "@/pages/panel/categories";
+import {ImagesIndexPage, ImagesCreatePage} from "@/pages/panel/images";
 
 export const router = createBrowserRouter([
 
@@ -31,16 +38,23 @@ export const router = createBrowserRouter([
                             { index: true, element: <Dashboard /> },
                             {
                                 path: 'categories',
-                                element: <PanelCategoryLayout />,
+                                element: <PanelCategoriesLayout />,
                                 children: [
-                                    { index: true, element: <h1>categories</h1> },
+                                    { index: true, element: <CategoriesIndexPage /> },
                                     { path: 'create', element: <h1>create</h1> },
                                     { path: 'sort', element: <h1>sort</h1> },
                                 ]
-
                             },
                             { path: 'tags', element: <h1>tags</h1> },
-                            { path: 'images', element: <h1>images</h1> },
+                            {
+                                path: 'images',
+                                element: <PanelImagesLayout />,
+                                children: [
+                                    { index: true, element: <ImagesIndexPage /> },
+                                    { path: 'create', element: <ImagesCreatePage />},
+                                    { path: 'sort', element: <h1>sort</h1> },
+                                ]
+                            },
                         ]
                     }
                 ]

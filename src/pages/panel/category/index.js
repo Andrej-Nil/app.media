@@ -1,1 +1,0 @@
-export { default as PanelCategoryNav } from './PanelCategoryNav';

@@ -1,5 +1,21 @@
 .panel-nav{
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 5px;
+}
+
+.panel-nav__item{
+  padding: 10px 20px 10px 0;
+  border-radius: 5px;
+  transition: 0.2s ease-in-out;
+  &.active{
+    background: var(--surface-color);
+    padding: 10px 20px;
+  }
+  &:hover{
+    background: var(--surface-color);
+    padding: 10px 20px;
+  }
+
+
 }

@@ -1,0 +1,1 @@
+export {default as ImageCreateForm } from "./image-create/ui/ImageCreateForm";
